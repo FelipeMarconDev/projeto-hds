@@ -61,7 +61,7 @@ header {
 header > * {
     width: 100%;
     max-width: var(--desktop_largura_max);
-    justify-self: center;
+    margin-inline: auto;
 }
 
 header h1 {
